@@ -1,6 +1,6 @@
 # 👋 Hi there!
 
-I'm a **Junior AI & Machine Learning Engineer** interested in Data Science, Deep Learning, and building practical AI solutions. I enjoy working with data, developing predictive models, and building machine learning systems from data preparation to deployment.
+I'm a **AI & Machine Learning Engineer** interested in Data Science, Deep Learning, and building practical AI solutions. I enjoy working with data, developing predictive models, and building machine learning systems from data preparation to deployment.
 
 ---
 
