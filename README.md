@@ -1,20 +1,41 @@
-<p><img src="./assets/cairo.svg" width="100%" alt="Ahmed Ashour — AI and Machine Learning Engineer"></p>
+# 👋 Hi there!
 
-I’m **Ahmed Ali Ashour**, an AI and machine learning engineer based in Egypt. I work on data science and computer vision, from training models in **Python** to serving predictions with **FastAPI**.
+I'm a **AI & Machine Learning Engineer** interested in Data Science, Deep Learning, and building practical AI solutions. I enjoy working with data, developing predictive models, and building machine learning systems from data preparation to deployment.
 
-[Portfolio ↗](https://ahmed-ali-ashour.vercel.app/) · [LinkedIn ↗](https://www.linkedin.com/in/ahmed-ali-ashour/)
+---
 
-## Specialties
+## 🎯 Focus
 
-<p>
-  <img src="./assets/data.svg" width="49%" alt="Data analysis — Python · SQL · pandas · NumPy">
-  <img src="./assets/learning.svg" width="49%" alt="Machine learning — scikit-learn · XGBoost · TensorFlow">
-  <img src="./assets/vision.svg" width="49%" alt="Computer vision — PyTorch · OpenCV · Grad-CAM">
-  <img src="./assets/api.svg" width="49%" alt="Model deployment — FastAPI · Pydantic · Docker">
-</p>
+* **Machine Learning & Data Science:** Building, training, and evaluating predictive models.
+* **Deep Learning & Computer Vision:** Working with neural networks, image processing, and classification.
+* **Python Development:** Writing clean, modular, and maintainable code.
+* **ML Engineering & Deployment:** Building ML pipelines, developing REST APIs, and deploying models.
+* **Data Analysis & Feature Engineering:** Exploring data and preparing features for machine learning.
+* **Data Structures & Algorithms:** Improving problem-solving and algorithmic thinking.
 
-## What I’m exploring
+---
 
-**Can a model get the right answer for the wrong reason?** I use Grad-CAM heatmaps to check whether a chest X-ray classifier focused on the lungs or on something in the background.
+## 🧠 Goals
 
-I’m also learning how to compare training runs with **MLflow** and deploy models on **Azure**.
+* Deepen my knowledge of Machine Learning and Deep Learning.
+* Build and deploy production-ready AI applications.
+* Develop practical skills in MLOps and Cloud AI.
+* Explore advanced Computer Vision and Natural Language Processing.
+* Improve my Software Engineering and System Design skills.
+* Contribute to open-source projects.
+
+---
+
+## ⚙️ Tech Stack
+
+* **Languages:** Python, SQL
+* **Machine Learning:** Scikit-learn, XGBoost, Imbalanced-learn
+* **Deep Learning:** TensorFlow, Keras, PyTorch
+* **Computer Vision:** OpenCV, Image Processing
+* **Data Analysis:** Pandas, NumPy
+* **Data Visualization:** Matplotlib, Seaborn
+* **API Development:** FastAPI, REST APIs, Pydantic, Uvicorn
+* **ML Engineering:** ML Pipelines, Feature Engineering, Cross-Validation, Hyperparameter Tuning, Model Evaluation
+* **Deployment:** Docker, Railway, Vercel
+* **MLOps & Cloud AI:** MLflow (Learning), Microsoft Azure AI (Learning)
+* **Developer Tools:** Git, GitHub, Linux, Jupyter Notebook, VS Code, Postman
